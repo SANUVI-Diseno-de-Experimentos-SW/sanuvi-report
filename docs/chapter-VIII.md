@@ -1354,16 +1354,65 @@ Los cambios de puntuación son preliminares y se basan en los resultados de la s
 
 | Campo | Dato |
 |-------|------|
-| Fecha | [DD/MM/AAAA] |
-| Participantes | [Nombres] |
-| Experimentos revisados | [EC-01, EC-02] |
-| Decisiones tomadas | [Decisiones] |
+| Fecha | 28/11/2026 |
+| Modalidad | Virtual (Zoom) |
+| Participantes | Quijandria Araneda, Vicente; Baca Camargo, Vitaly Arturo; Peñaranda Caldas, Gabriel Augusto; Apaza Bocanegra, Elizabeth Noelia; Damián Pereira, Luis Alberto |
+| Experimentos revisados | EC-01 (FerovaFamily), EC-02 (FerovaClinic), EC-03 (Landing Page) |
+| Decisiones tomadas | EC-01: PERSEVERE · EC-02: PERSEVERE · EC-03: PIVOT |
 
-<img src="../assets/img/chapter-VIII/shareback-session.png" alt="Shareback Session">
+**Agenda de la sesión**
+
+1. Presentación de los resultados de EC-01, EC-02 y EC-03 (sección 8.4.1).
+2. Revisión de las decisiones *persevere / pivot* y de la repriorización del backlog (sección 8.4.2).
+3. Revisión de la auditoría sincera realizada al proyecto.
+4. Acuerdo de acciones de mejora y próximos experimentos.
+
+**Hallazgos compartidos**
+
+| Experimento | Hallazgo principal | Aprendizaje del equipo |
+|-------------|--------------------|------------------------|
+| EC-01 FerovaFamily | M-01 mejoró de forma significativa (60 % → 80 %, p = 0.0004). M-02 mejoró (40 % → 70 %) pero sin significancia (p = 0.370). | La tarjeta de progreso motiva la confirmación diaria. Falta evidencia para afirmar el efecto sobre la adherencia semanal. |
+| EC-02 FerovaClinic | M-03 se redujo de forma significativa (95 s → 70 s, p ≈ 0.000001). M-04 bajó (30 % → 10 %) sin significancia (p = 0.104). | Las ayudas visuales aceleran la identificación de pacientes de riesgo. El efecto sobre los errores de registro necesita una muestra mayor. |
+| EC-03 Landing Page | M-07 (20 % → 36 %) y M-08 (70 % → 94.4 %) mejoraron, pero sin significancia (p = 0.118 y p = 0.116). | Una mejora observada no equivale a una mejora comprobada. Los CTA deben rediseñarse y volver a evaluarse. |
 
 **Learning Workflow**
 
-<!-- COMPLETAR -->
+El equipo sigue un ciclo continuo en el que cada experimento termina en una decisión y en nuevas preguntas:
+
+1. **Medir:** se recogen las métricas de control y experimentales definidas en 8.2.2.
+2. **Analizar:** se comparan las condiciones con un nivel de significancia α = 0.05 (8.4.1).
+3. **Decidir:** cada experimento termina en *persevere*, *pivot* o *kill*. En este ciclo: EC-01 y EC-02 continúan, EC-03 cambia de rumbo.
+4. **Repriorizar:** el Question Backlog se vuelve a puntuar (8.4.2). Q-01 y Q-02 se mantienen al inicio, Q-09 entra como pregunta nueva y Q-03 baja una posición.
+5. **Compartir:** la sesión de shareback comunica los aprendizajes a todo el equipo y fija las acciones de mejora.
+6. **Volver a experimentar:** las acciones y las preguntas abiertas alimentan el siguiente ciclo de experimentación.
+
+**Auditoría del proyecto**
+
+Según la auditoría sincera realizada al proyecto, que revisó el código y la infraestructura del repositorio, el equipo debería mejorar los siguientes puntos.
+
+| # | Área | Hallazgo | Prioridad | Acción propuesta |
+|---|------|----------|-----------|------------------|
+| 1 | Seguridad | El archivo `.env` de `ferova-clinic-web` está versionado en Git (existe un commit "add env"). Además, su `.gitignore` contiene `!.env`, que anula la regla anterior que lo ignora. | Alta | Quitar `.env` del control de versiones, corregir el `.gitignore` y restringir por dominio la clave de Google Maps. |
+| 2 | Seguridad | `ferova-infra` contiene `.env`, `.env.bak-local-mongo` y `admin-credentials.txt` y no tiene `.gitignore` ni repositorio propio. Si se sube tal cual, las credenciales quedarían expuestas. | Alta | Añadir `.gitignore`, mover los secretos a un gestor de secretos y rotar las credenciales que ya hayan estado en claro. |
+| 3 | Seguridad | El backend usa una clave JWT de respaldo (`"default-secret-key"`) si falta `JWT_SECRET`. La lógica de JWT está repetida en tres clases (`AuthMiddleware`, `JwtService`, `JwtTokenService`). | Alta | Hacer que la aplicación falle al iniciar si falta `JWT_SECRET` y unificar la lógica en un único servicio. |
+| 4 | Seguridad | La política CORS permite cualquier origen (`AllowAnyOrigin`). | Media | Limitar los orígenes a los dominios de FerovaFamily y FerovaClinic. |
+| 5 | Infraestructura | `nginx` solo escucha en el puerto 80, sin HTTPS, en una API que maneja datos de salud de menores y madres. | Alta | Configurar TLS (por ejemplo, certificado gratuito con Let's Encrypt) y redirigir HTTP a HTTPS. |
+| 6 | Calidad | El backend tiene unas 150 pruebas (unitarias e integración), un buen punto de partida. El frontend web solo tiene la prueba base `app.spec.ts` y la app Android solo conserva las pruebas de ejemplo de la plantilla. | Media | Añadir pruebas a los flujos que se experimentaron: tarjeta de progreso, mapa de calor y alertas de hemoglobina. |
+| 7 | Calidad | No se encontraron flujos de CI/CD (`.github/workflows`). El despliegue depende de `deploy.sh`. | Media | Crear un pipeline que compile, ejecute las pruebas y despliegue. |
+| 8 | Experimentación | No se encontró en el código una herramienta de analítica (por ejemplo, PostHog o Firebase Analytics) que respalde el plan de tracking de 8.2.8. Las diferencias estadísticas de 8.4 deben validarse con datos reales. | Media | Implementar el tracking de M-01 a M-08 antes del siguiente ciclo y registrar el tamaño de muestra de cada experimento. |
+| 9 | Mantenimiento | El frontend conserva llamadas a `console.log` en producción. | Baja | Eliminarlas o sustituirlas por un servicio de logging. |
+
+**Acciones acordadas**
+
+| Acción | Origen | Prioridad |
+|--------|--------|-----------|
+| Mantener y ampliar EC-01 con mayor muestra para validar M-02. | 8.4.1 | Alta |
+| Mantener y ampliar EC-02 para validar M-04. | 8.4.1 | Alta |
+| Rediseñar los CTA de la Landing Page y volver a evaluar (Q-09). | 8.4.2 | Alta |
+| Retirar secretos del repositorio, rotar credenciales y corregir `.gitignore`. | Auditoría #1 y #2 | Alta |
+| Eliminar la clave JWT por defecto y habilitar HTTPS. | Auditoría #3 y #5 | Alta |
+| Limitar CORS, añadir CI/CD y ampliar pruebas del frontend y móvil. | Auditoría #4, #6 y #7 | Media |
+| Implementar el tracking de métricas del plan 8.2.8. | Auditoría #8 | Media |
 
 ## 8.6. To-Be Software Platform Pre-launch
 
