@@ -1397,6 +1397,8 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 | 3 | Seguridad | El backend usa una clave JWT de respaldo (`"default-secret-key"`) si falta `JWT_SECRET`. La lógica de JWT está repetida en tres clases (`AuthMiddleware`, `JwtService`, `JwtTokenService`). | Alta | Hacer que la aplicación falle al iniciar si falta `JWT_SECRET` y unificar la lógica en un único servicio. |
 | 4 | Seguridad | La política CORS permite cualquier origen (`AllowAnyOrigin`). | Media | Limitar los orígenes a los dominios de FerovaFamily y FerovaClinic. |
 | 5 | Infraestructura | `nginx` solo escucha en el puerto 80, sin HTTPS, en una API que maneja datos de salud de menores y madres. | Alta | Configurar TLS (por ejemplo, certificado gratuito con Let's Encrypt) y redirigir HTTP a HTTPS. |
+| 6 | Calidad | El backend tiene unas 150 pruebas (unitarias e integración), un buen punto de partida. El frontend web solo tiene la prueba base `app.spec.ts` y la app Android solo conserva las pruebas de ejemplo de la plantilla. | Media | Añadir pruebas a los flujos que se experimentaron: tarjeta de progreso, mapa de calor y alertas de hemoglobina. |
+| 7 | Calidad | No se encontraron flujos de CI/CD (`.github/workflows`). El despliegue depende de `deploy.sh`. | Media | Crear un pipeline que compile, ejecute las pruebas y despliegue. |
 
 ## 8.6. To-Be Software Platform Pre-launch
 
