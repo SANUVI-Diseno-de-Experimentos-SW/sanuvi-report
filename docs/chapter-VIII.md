@@ -970,9 +970,9 @@ A diferencia de otras fases, en el ciclo de experimentación To-Be la Landing Pa
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
-| ferova-landing-page | `feature/ec-03-landing-variant-b` | [completar] | feat(landing): add INS/MINSA figures with cited sources (US-TB04) | [completar] |
-| ferova-landing-page | `feature/ec-03-landing-variant-b` | [completar] | feat(landing): add role-specific CTAs for FerovaFamily and FerovaClinic (US-TB05) | [completar] |
-| ferova-landing-page | `feature/ec-03-landing-variant-b` | [completar] | feat(landing): split unique sessions between variants A and B and log CTA clicks | [completar] |
+| ferova-landing-page | `feature/ec-03-landing-variant-b` | 92964bc | feat(landing): add INS/MINSA figures with cited sources (US-TB04) | 2026-09-28 |
+| ferova-landing-page | `feature/ec-03-landing-variant-b` | 92964bc | feat(landing): add role-specific CTAs for FerovaFamily and FerovaClinic (US-TB05) | 2026-09-28 |
+| ferova-landing-page | `feature/ec-03-landing-variant-b` | 92964bc | feat(landing): split unique sessions between variants A and B and log CTA clicks | 2026-09-28 |
 
 ##### Implemented Landing Page Feature by To-Be User Story
 
@@ -1021,8 +1021,8 @@ En esta sección se presenta la evidencia de implementación de FerovaClinic cor
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
-| FerovaClinic (frontend web) | `feature/ec-02-heatmap-labels` | [completar] | feat(heatmap): show explicit adherence percentages and "Sin datos" label (US-TB02) | [completar] |
-| FerovaClinic (frontend web) | `feature/ec-02-hemoglobin-alerts` | [completar] | feat(hemoglobin): add non-blocking alerts for atypical age and hemoglobin values (US-TB03) | [completar] |
+| FerovaClinic (frontend web) | `feature/ec-02-heatmap-labels` | cea708e | feat(heatmap): show explicit adherence percentages and "Sin datos" label (US-TB02) | 2026-10-25 |
+| FerovaClinic (frontend web) | `feature/ec-02-hemoglobin-alerts` | cea708e | feat(hemoglobin): add non-blocking alerts for atypical age and hemoglobin values (US-TB03) | 2026-10-25 |
 
 ##### Implemented Frontend Feature by To-Be User Story
 
@@ -1081,8 +1081,8 @@ En esta sección se presenta la evidencia de implementación de FerovaFamily (Ko
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
-| ferova-mobile-android | `feature/ec-01-progress-card` | [completar] | feat(home): add progress summary card with streak, 75 % goal and last hemoglobin (US-TB01) | [completar] |
-| ferova-mobile-android | `feature/ec-01-progress-card` | [completar] | feat(analytics): track adherence, streak and hemoglobin views with Firebase Analytics | [completar] |
+| ferova-mobile-android | `feature/ec-01-progress-card` | 1e9deb7 | feat(home): add progress summary card with streak, 75 % goal and last hemoglobin (US-TB01) | 2026-09-30 |
+| ferova-mobile-android | `feature/ec-01-progress-card` | 1e9deb7 | feat(analytics): track adherence, streak and hemoglobin views with Firebase Analytics | 2026-09-30 |
 
 ##### Implemented Mobile Feature by To-Be User Story
 
@@ -1104,15 +1104,15 @@ La integración de Firebase Analytics en el proyecto `ferova-family-68bb1` y la 
 
 **Grupo experimental** — pantalla de inicio con la tarjeta resumen:
 
-<img src="../assets/img/chapter-VIII/to-be-mobile/home-progress-card.png" width="250px" alt="Pantalla de inicio de FerovaFamily con tarjeta resumen de progreso">
+<img src="../assets/img/chapter-VIII/to-be-mobile/home-progress-card.jpeg" width="250px" alt="Pantalla de inicio de FerovaFamily con tarjeta resumen de progreso">
 
 **Grupo de control** — pantalla de inicio actual, sin tarjeta resumen:
 
-<img src="../assets/img/chapter-VIII/to-be-mobile/home-control.png" width="250px" alt="Pantalla de inicio de FerovaFamily sin tarjeta resumen">
+<img src="../assets/img/chapter-VIII/to-be-mobile/home-control.jpeg" width="250px" alt="Pantalla de inicio de FerovaFamily sin tarjeta resumen">
 
 **Paciente sin control de hemoglobina** — tarjeta con estado vacío:
 
-<img src="../assets/img/chapter-VIII/to-be-mobile/home-empty-hemoglobin.png" width="250px" alt="Tarjeta resumen sin registro de hemoglobina">
+<img src="../assets/img/chapter-VIII/to-be-mobile/home-empty-hemoglobin.jpeg" width="250px" alt="Tarjeta resumen sin registro de hemoglobina">
 
 ##### Deployment Evidence
 
@@ -1195,10 +1195,10 @@ La participación en el Sprint se distribuyó, según el *Sprint Backlog 2*, de 
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
-| **ferova-landing-page** | `feature/ec-03-landing-variant-b` | [completar] | feat(landing): add role-specific CTAs for FerovaFamily and FerovaClinic (US-TB05) | [completar] |
-| **FerovaClinic (frontend web)** | `feature/ec-02-heatmap-labels` | [completar] | feat(heatmap): show explicit adherence percentages and "Sin datos" label (US-TB02) | [completar] |
-| **FerovaClinic (frontend web)** | `feature/ec-02-hemoglobin-alerts` | [completar] | feat(hemoglobin): add non-blocking alerts for atypical age and hemoglobin values (US-TB03) | [completar] |
-| **ferova-mobile-android** | `feature/ec-01-progress-card` | [completar] | feat(home): add progress summary card with streak, 75 % goal and last hemoglobin (US-TB01) | [completar] |
+| **ferova-landing-page** | `feature/ec-03-landing-variant-b` | f865bb1 | feat(landing): add role-specific CTAs for FerovaFamily and FerovaClinic (US-TB05) | 2026-11-09 |
+| **FerovaClinic (frontend web)** | `feature/ec-02-heatmap-labels` | 39be8c1 | feat(heatmap): show explicit adherence percentages and "Sin datos" label (US-TB02) | 2026-10-24 |
+| **FerovaClinic (frontend web)** | `feature/ec-02-hemoglobin-alerts` | 39be8c1 | feat(hemoglobin): add non-blocking alerts for atypical age and hemoglobin values (US-TB03) | 2026-10-24 |
+| **ferova-mobile-android** | `feature/ec-01-progress-card` | 1e9deb7 | feat(home): add progress summary card with streak, 75 % goal and last hemoglobin (US-TB01) | 2026-09-30 |
 | **WebApplication1** | `main` | - | *Sin modificaciones funcionales para este Sprint (reutilización de la API)* | - |
 
 ##### Interpretación de la Colaboración y Dinámica de Equipo
