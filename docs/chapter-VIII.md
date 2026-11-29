@@ -917,7 +917,7 @@ El presente *Sprint Backlog* corresponde al sprint de experimentación To-Be de 
 | Campo | Valor |
 |-------|-------|
 | Sprint # | Sprint 2 |
-| Date | [YYYY-MM-DD] |
+| Date | 2026-11-19 |
 | Sprint 2 Goal | Implementar el *Simplest Useful Thing* de `EC-01`, `EC-02` y `EC-03` y su medición mínima, de modo que los tres experimentos puedan ejecutarse en el calendario de 8.2.6. |
 | Sprint 2 Velocity | 18 Story Points (todas las historias completadas) |
 | Sum of Story Points | 18 |
