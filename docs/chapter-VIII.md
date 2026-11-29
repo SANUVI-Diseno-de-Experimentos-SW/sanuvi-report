@@ -1367,6 +1367,14 @@ Los cambios de puntuación son preliminares y se basan en los resultados de la s
 3. Revisión de la auditoría sincera realizada al proyecto.
 4. Acuerdo de acciones de mejora y próximos experimentos.
 
+**Hallazgos compartidos**
+
+| Experimento | Hallazgo principal | Aprendizaje del equipo |
+|-------------|--------------------|------------------------|
+| EC-01 FerovaFamily | M-01 mejoró de forma significativa (60 % → 80 %, p = 0.0004). M-02 mejoró (40 % → 70 %) pero sin significancia (p = 0.370). | La tarjeta de progreso motiva la confirmación diaria. Falta evidencia para afirmar el efecto sobre la adherencia semanal. |
+| EC-02 FerovaClinic | M-03 se redujo de forma significativa (95 s → 70 s, p ≈ 0.000001). M-04 bajó (30 % → 10 %) sin significancia (p = 0.104). | Las ayudas visuales aceleran la identificación de pacientes de riesgo. El efecto sobre los errores de registro necesita una muestra mayor. |
+| EC-03 Landing Page | M-07 (20 % → 36 %) y M-08 (70 % → 94.4 %) mejoraron, pero sin significancia (p = 0.118 y p = 0.116). | Una mejora observada no equivale a una mejora comprobada. Los CTA deben rediseñarse y volver a evaluarse. |
+
 ## 8.6. To-Be Software Platform Pre-launch
 
 ### 8.6.1. About-the-Product Intro Video
