@@ -1163,7 +1163,7 @@ Los datos de `M-01` y `M-02` se calculan a partir de los registros de dosis prog
 
 El backend (ASP.NET Core, .NET 9) permanece desplegado en Railway mediante Dockerfile, y el *workflow* `backend-ci.yml` verifica su compilación en cada `push` y `pull_request` (secciones 7.1 y 7.3). La disponibilidad del servicio y de sus endpoints se comprueba mediante Swagger UI.
 
-**Link de despliegue del backend:** https://webapplication1-production-3774.up.railway.app
+**Link de despliegue del backend:** https://webapplication1-production-3774.up.railway.app/api-docs
 
 <img src="../assets/img/chapter-VIII/to-be-backend/swagger-endpoints-reused.png" width="800px" alt="Swagger UI con los endpoints reutilizados por los experimentos">
 
