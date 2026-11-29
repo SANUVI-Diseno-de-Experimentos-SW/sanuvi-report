@@ -1399,6 +1399,8 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 | 5 | Infraestructura | `nginx` solo escucha en el puerto 80, sin HTTPS, en una API que maneja datos de salud de menores y madres. | Alta | Configurar TLS (por ejemplo, certificado gratuito con Let's Encrypt) y redirigir HTTP a HTTPS. |
 | 6 | Calidad | El backend tiene unas 150 pruebas (unitarias e integración), un buen punto de partida. El frontend web solo tiene la prueba base `app.spec.ts` y la app Android solo conserva las pruebas de ejemplo de la plantilla. | Media | Añadir pruebas a los flujos que se experimentaron: tarjeta de progreso, mapa de calor y alertas de hemoglobina. |
 | 7 | Calidad | No se encontraron flujos de CI/CD (`.github/workflows`). El despliegue depende de `deploy.sh`. | Media | Crear un pipeline que compile, ejecute las pruebas y despliegue. |
+| 8 | Experimentación | No se encontró en el código una herramienta de analítica (por ejemplo, PostHog o Firebase Analytics) que respalde el plan de tracking de 8.2.8. Las diferencias estadísticas de 8.4 deben validarse con datos reales. | Media | Implementar el tracking de M-01 a M-08 antes del siguiente ciclo y registrar el tamaño de muestra de cada experimento. |
+| 9 | Mantenimiento | El frontend conserva llamadas a `console.log` en producción. | Baja | Eliminarlas o sustituirlas por un servicio de logging. |
 
 ## 8.6. To-Be Software Platform Pre-launch
 
