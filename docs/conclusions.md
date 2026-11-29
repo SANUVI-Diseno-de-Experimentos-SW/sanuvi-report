@@ -79,29 +79,3 @@ La incorporación de verificaciones de disponibilidad, revisión de logs y segui
 La definición de componentes de alertas y notificaciones permitió organizar los eventos relevantes según su origen, tipo, canal y destinatario. Se identificaron mecanismos para consultar los fallos de GitHub Actions, revisar los eventos del backend en Railway, verificar las implementaciones de Azure y distribuir versiones móviles mediante Firebase App Distribution.
 
 Esta organización facilita la identificación y seguimiento de incidencias técnicas y permite diferenciar los eventos dirigidos al equipo de desarrollo de aquellos relacionados con la validación de versiones por parte de los testers. La consolidación de mecanismos de comunicación y seguimiento constituye una oportunidad para fortalecer la respuesta ante incidentes.
-
-</div>
-
-## Video App Validation
-
-| Campo | Dato |
-|-------|------|
-| Enlace del video | [URL de Microsoft Stream] |
-| Duración | [mm:ss] |
-
-<img src="../assets/img/conclusions/video-app-validation.png" alt="Captura del video App Validation">
-
-<!-- COMPLETAR -->
-
-## Video About-the-Team
-
-| Campo | Dato |
-|-------|------|
-| Enlace del video | [URL de Microsoft Stream] |
-| Duración | [mm:ss] |
-
-<img src="../assets/img/conclusions/video-about-the-team.png" alt="Captura del video About-the-Team">
-
-> El video incluye los testimonios de cada integrante sobre cómo el trabajo desarrollado contribuyó al **ABET - EAC - Student Outcome 4**.
-
-<!-- COMPLETAR -->
