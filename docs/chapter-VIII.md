@@ -1395,6 +1395,8 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 | 1 | Seguridad | El archivo `.env` de `ferova-clinic-web` está versionado en Git (existe un commit "add env"). Además, su `.gitignore` contiene `!.env`, que anula la regla anterior que lo ignora. | Alta | Quitar `.env` del control de versiones, corregir el `.gitignore` y restringir por dominio la clave de Google Maps. |
 | 2 | Seguridad | `ferova-infra` contiene `.env`, `.env.bak-local-mongo` y `admin-credentials.txt` y no tiene `.gitignore` ni repositorio propio. Si se sube tal cual, las credenciales quedarían expuestas. | Alta | Añadir `.gitignore`, mover los secretos a un gestor de secretos y rotar las credenciales que ya hayan estado en claro. |
 | 3 | Seguridad | El backend usa una clave JWT de respaldo (`"default-secret-key"`) si falta `JWT_SECRET`. La lógica de JWT está repetida en tres clases (`AuthMiddleware`, `JwtService`, `JwtTokenService`). | Alta | Hacer que la aplicación falle al iniciar si falta `JWT_SECRET` y unificar la lógica en un único servicio. |
+| 4 | Seguridad | La política CORS permite cualquier origen (`AllowAnyOrigin`). | Media | Limitar los orígenes a los dominios de FerovaFamily y FerovaClinic. |
+| 5 | Infraestructura | `nginx` solo escucha en el puerto 80, sin HTTPS, en una API que maneja datos de salud de menores y madres. | Alta | Configurar TLS (por ejemplo, certificado gratuito con Let's Encrypt) y redirigir HTTP a HTTPS. |
 
 ## 8.6. To-Be Software Platform Pre-launch
 
