@@ -1513,8 +1513,3 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 
 <img src="../assets/img/chapter-VIII/about-the-product-intro.png" alt="Captura del video intro">
 
-### 8.6.2. Resumen usando Gees Framework
-
-> Resumen del ciclo experimental aplicando el **Gees Framework**.
-
-<!-- COMPLETAR -->
