@@ -1064,7 +1064,7 @@ Estos cambios permiten contrastar las hipótesis de `EC-02`: que los porcentajes
 
 **Grupo experimental** — advertencia preventiva por valor atípico en el control de hemoglobina:
 
-<img src="../assets/img/chapter-VIII/to-be-frontend-web/hemoglobin-alert.png" width="700px" alt="Advertencia por valor atipico en el formulario de control de hemoglobina">
+<img src="../assets/img/chapter-VIII/to-be-frontend-web/hemoglobin-alert.jpeg" width="700px" alt="Advertencia por valor atipico en el formulario de control de hemoglobina">
 
 ##### Deployment Evidence
 
