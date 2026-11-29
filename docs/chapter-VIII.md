@@ -1507,8 +1507,9 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 
 | Campo | Dato |
 |-------|------|
-| Enlace del video | [URL de Microsoft Stream] |
-| Duración | [mm:ss] |
+| Enlace del video (Microsoft Stream) | [Video About-the-Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201822697_upc_edu_pe/IQBQbuwzJ7uRR4dBZFUT9qBSAbu6bmY5ZjkGig1zBfYDx0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ZF9dZn) |
+| Enlace del video (YouTube) | [URL de YouTube] |
+| Duración | 01:00 |
 
 <img src="../assets/img/chapter-VIII/about-the-product-intro.png" alt="Captura del video intro">
 
