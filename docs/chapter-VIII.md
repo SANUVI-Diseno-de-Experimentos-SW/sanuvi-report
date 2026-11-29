@@ -1000,13 +1000,13 @@ A diferencia de otras fases, en el ciclo de experimentación To-Be la Landing Pa
 
 ##### Deployment Evidence
 
-La Landing Page permanece desplegada en GitHub Pages. **Link de despliegue:** [completar URL de GitHub Pages]
+La Landing Page permanece desplegada en GitHub Pages. **Link de despliegue:** https://sanuvi-diseno-de-experimentos-sw.github.io/ferova-landing-page/
 
-<img src="../assets/img/chapter-VIII/to-be-landing/variante-a-control.png" width="700px" alt="Landing Page Variante A (control)">
+<img src="../assets/img/chapter-VIII/LP/variante-a-control.png" width="700px" alt="Landing Page Variante A (control)">
 
 *Variante A (control): versión actual de la Landing Page.*
 
-<img src="../assets/img/chapter-VIII/to-be-landing/variante-b-experimental.png" width="700px" alt="Landing Page Variante B (experimental)">
+<img src="../assets/img/chapter-VIII/LP/variante-b-experimental.png" width="700px" alt="Landing Page Variante B (experimental)">
 
 *Variante B (experimental): cifras con fuente INS/MINSA y botones de acceso diferenciados por rol.*
 
