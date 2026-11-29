@@ -153,9 +153,6 @@ Durante este avance del trabajo, se desarrollaron los siguientes puntos del repo
 
 <div style="page-break-after: always;"></div>
 
-### Entrega TB1
-
-<div style="page-break-after: always;"></div>
 
 ### Entrega AV2
 
@@ -172,10 +169,22 @@ Commits por integrante
 - Peñaranda Caldas, Gabriel Augusto (gapc2124): 0 commits
 - Quijandría Araneda, Vicente (vquijandria): 0 commits
 
-### Entrega TB2
-
 <div style="page-break-after: always;"></div>
 
+### Entrega TB2
+
+<div align="center">
+  <img src="assets/img/introduction/tb2.png">
+</div>
+
+la captura de GitHub Pulse correspondiente al periodo del 28 de octubre al 28 de noviembre de 2026, donde se muestran los pull requests, commits, archivos modificados y principales colaboradores del repositorio.
+
+Commits por integrante
+- Baca Camargo, Vitaly Arturo (Mr-code-star): 94 commits
+- Damián Pereira, Luis Alberto (luisdamian8): 26 commits
+- Apaza Bocanegra, Elizabeth Noelia (Elizabeth-Apaza): 15 commit
+- Peñaranda Caldas, Gabriel Augusto (gapc2124): 12 commits
+- Quijandría Araneda, Vicente (vquijandria): 2 commits
 
 <div style="page-break-after: always;"></div>
 
