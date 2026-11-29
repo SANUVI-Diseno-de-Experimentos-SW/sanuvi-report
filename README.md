@@ -128,26 +128,17 @@ Durante este avance del trabajo, se desarrollaron los siguientes puntos del repo
 
 <div class="toc">
 
-**Carátula e información esencial**<br>
-**Registro de versiones y Project Report Collaboration Insights**<br>
-**Capítulo I: Introducción**<br>
-**Capítulo II: Requirements Elicitation & Analysis**<br>
-**Capítulo III: Requirements Specification**<br>
-**Capítulo IV: Product Design**<br>
-**Capítulo V: Product Implementation**<br>
-**Conclusiones**<br><br>
-
 <div align="center">
   <img src="assets/img/introduction/ollaboration-av1.png">
 </div>
 
 ### Commits por integrante
 
-**Baca Camargo, Vitaly Arturo (`Mr-code-star`)**: 86 commits<br>
-**Apaza Bocanegra, Elizabeth Noelia (`Elizabeth-Apaza`)**: 29 commits<br>
-**Damián Pereira, Luis Alberto (`luisdamian8`)**: 6 commits<br>
-**Peñaranda Caldas,Gabriel Augusto (`gapc2124`)**: 3 commits<br>
-**Quijandria Araneda, Vicente (`vquijandria`)**: 0 commits
+- Baca Camargo, Vitaly Arturo (`Mr-code-star`): 86 commits
+- Apaza Bocanegra, Elizabeth Noelia (`Elizabeth-Apaza`): 29 commits
+- Damián Pereira, Luis Alberto (`luisdamian8`): 6 commits
+- Peñaranda Caldas,Gabriel Augusto (`gapc2124`): 3 commits
+- Quijandria Araneda, Vicente (`vquijandria`): 0 commits
 
 </div>
 
@@ -162,7 +153,8 @@ Durante este avance del trabajo, se desarrollaron los siguientes puntos del repo
 
 la captura de GitHub Pulse correspondiente al periodo del 12 de octubre al 12 de noviembre de 2026, donde se muestran los pull requests, commits, archivos modificados y principales colaboradores del repositorio.
 
-Commits por integrante
+### Commits por integrante
+
 - Baca Camargo, Vitaly Arturo (Mr-code-star): 83 commits
 - Damián Pereira, Luis Alberto (luisdamian8): 6 commits
 - Apaza Bocanegra, Elizabeth Noelia (Elizabeth-Apaza): 1 commit
@@ -179,7 +171,8 @@ Commits por integrante
 
 la captura de GitHub Pulse correspondiente al periodo del 28 de octubre al 28 de noviembre de 2026, donde se muestran los pull requests, commits, archivos modificados y principales colaboradores del repositorio.
 
-Commits por integrante
+### Commits por integrante
+
 - Baca Camargo, Vitaly Arturo (Mr-code-star): 94 commits
 - Damián Pereira, Luis Alberto (luisdamian8): 26 commits
 - Apaza Bocanegra, Elizabeth Noelia (Elizabeth-Apaza): 15 commit
