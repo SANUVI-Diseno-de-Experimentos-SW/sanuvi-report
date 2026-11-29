@@ -1375,6 +1375,17 @@ Los cambios de puntuación son preliminares y se basan en los resultados de la s
 | EC-02 FerovaClinic | M-03 se redujo de forma significativa (95 s → 70 s, p ≈ 0.000001). M-04 bajó (30 % → 10 %) sin significancia (p = 0.104). | Las ayudas visuales aceleran la identificación de pacientes de riesgo. El efecto sobre los errores de registro necesita una muestra mayor. |
 | EC-03 Landing Page | M-07 (20 % → 36 %) y M-08 (70 % → 94.4 %) mejoraron, pero sin significancia (p = 0.118 y p = 0.116). | Una mejora observada no equivale a una mejora comprobada. Los CTA deben rediseñarse y volver a evaluarse. |
 
+**Learning Workflow**
+
+El equipo sigue un ciclo continuo en el que cada experimento termina en una decisión y en nuevas preguntas:
+
+1. **Medir:** se recogen las métricas de control y experimentales definidas en 8.2.2.
+2. **Analizar:** se comparan las condiciones con un nivel de significancia α = 0.05 (8.4.1).
+3. **Decidir:** cada experimento termina en *persevere*, *pivot* o *kill*. En este ciclo: EC-01 y EC-02 continúan, EC-03 cambia de rumbo.
+4. **Repriorizar:** el Question Backlog se vuelve a puntuar (8.4.2). Q-01 y Q-02 se mantienen al inicio, Q-09 entra como pregunta nueva y Q-03 baja una posición.
+5. **Compartir:** la sesión de shareback comunica los aprendizajes a todo el equipo y fija las acciones de mejora.
+6. **Volver a experimentar:** las acciones y las preguntas abiertas alimentan el siguiente ciclo de experimentación.
+
 ## 8.6. To-Be Software Platform Pre-launch
 
 ### 8.6.1. About-the-Product Intro Video
