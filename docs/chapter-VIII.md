@@ -1354,16 +1354,11 @@ Los cambios de puntuación son preliminares y se basan en los resultados de la s
 
 | Campo | Dato |
 |-------|------|
-| Fecha | [DD/MM/AAAA] |
-| Participantes | [Nombres] |
-| Experimentos revisados | [EC-01, EC-02] |
-| Decisiones tomadas | [Decisiones] |
-
-<img src="../assets/img/chapter-VIII/shareback-session.png" alt="Shareback Session">
-
-**Learning Workflow**
-
-<!-- COMPLETAR -->
+| Fecha | 28/11/2026 |
+| Modalidad | Virtual (Zoom) |
+| Participantes | Quijandria Araneda, Vicente; Baca Camargo, Vitaly Arturo; Peñaranda Caldas, Gabriel Augusto; Apaza Bocanegra, Elizabeth Noelia; Damián Pereira, Luis Alberto |
+| Experimentos revisados | EC-01 (FerovaFamily), EC-02 (FerovaClinic), EC-03 (Landing Page) |
+| Decisiones tomadas | EC-01: PERSEVERE · EC-02: PERSEVERE · EC-03: PIVOT |
 
 ## 8.6. To-Be Software Platform Pre-launch
 
