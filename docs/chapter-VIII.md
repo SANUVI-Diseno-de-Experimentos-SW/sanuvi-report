@@ -1159,7 +1159,7 @@ El backend (ASP.NET Core, .NET 9) permanece desplegado en Railway mediante Docke
 
 **Link de despliegue del backend:** https://webapplication1-production-3774.up.railway.app/api-docs
 
-<img src="../assets/img/chapter-VIII/to-be-backend/swagger-endpoints-reused.png" width="800px" alt="Swagger UI con los endpoints reutilizados por los experimentos">
+<img src="../assets/img/chapter-VIII/to-be-backend/swagger-endpoints-reused.jpeg" width="800px" alt="Swagger UI con los endpoints reutilizados por los experimentos">
 
 ##### Summary of To-Be RESTful API Support
 
@@ -1187,7 +1187,9 @@ La participación en el Sprint se distribuyó, según el *Sprint Backlog 2*, de 
 
 ##### Analíticas de Colaboración (GitHub Insights)
 
-<img src="../assets/img/chapter-VIII/collaboration-insights.png" alt="Team Collaboration Insights">
+<img src="../assets/img/chapter-VIII/collaboration-insights-backend.jpeg" alt="Team Collaboration Insights">
+<img src="../assets/img/chapter-VIII/collaboration-insights-frontend.jpeg" alt="Team Collaboration Insights">
+<img src="../assets/img/chapter-VIII/collaboration-insights-landingPage.jpeg" alt="Team Collaboration Insights">
 
 *Captura de Insights → Contributors de los repositorios del Sprint 2 (`ferova-landing-page`, FerovaClinic, `ferova-mobile-android` y `WebApplication1`) y del repositorio del informe (`sanuvi-report`).*
 
