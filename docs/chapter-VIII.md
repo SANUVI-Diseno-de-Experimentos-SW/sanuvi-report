@@ -1411,6 +1411,8 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 | Rediseñar los CTA de la Landing Page y volver a evaluar (Q-09). | 8.4.2 | Alta |
 | Retirar secretos del repositorio, rotar credenciales y corregir `.gitignore`. | Auditoría #1 y #2 | Alta |
 | Eliminar la clave JWT por defecto y habilitar HTTPS. | Auditoría #3 y #5 | Alta |
+| Limitar CORS, añadir CI/CD y ampliar pruebas del frontend y móvil. | Auditoría #4, #6 y #7 | Media |
+| Implementar el tracking de métricas del plan 8.2.8. | Auditoría #8 | Media |
 
 ## 8.6. To-Be Software Platform Pre-launch
 
