@@ -914,12 +914,6 @@ Se mantienen las reglas de 8.2.6 y 8.2.8: los experimentos se ejecutan de forma 
 
 El presente *Sprint Backlog* corresponde al sprint de experimentación To-Be de Ferova. Su objetivo es implementar lo mínimo necesario para ejecutar las tres *Experiment Cards*: la tarjeta resumen de progreso en FerovaFamily, los porcentajes, la etiqueta "Sin datos" y las alertas preventivas en FerovaClinic, y la variante B de la Landing Page, junto con la medición definida en 8.2.8.
 
-**Board Screenshot:**
-
-<img src="../assets/img/chapter-VIII/to-be-sprint-backlog-2.png" alt="Board del Sprint Backlog 2" width="600px">
-
-**Board URL:** [completar enlace del tablero]
-
 | Campo | Valor |
 |-------|-------|
 | Sprint # | Sprint 2 |
