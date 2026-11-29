@@ -1360,6 +1360,13 @@ Los cambios de puntuación son preliminares y se basan en los resultados de la s
 | Experimentos revisados | EC-01 (FerovaFamily), EC-02 (FerovaClinic), EC-03 (Landing Page) |
 | Decisiones tomadas | EC-01: PERSEVERE · EC-02: PERSEVERE · EC-03: PIVOT |
 
+**Agenda de la sesión**
+
+1. Presentación de los resultados de EC-01, EC-02 y EC-03 (sección 8.4.1).
+2. Revisión de las decisiones *persevere / pivot* y de la repriorización del backlog (sección 8.4.2).
+3. Revisión de la auditoría sincera realizada al proyecto.
+4. Acuerdo de acciones de mejora y próximos experimentos.
+
 ## 8.6. To-Be Software Platform Pre-launch
 
 ### 8.6.1. About-the-Product Intro Video
