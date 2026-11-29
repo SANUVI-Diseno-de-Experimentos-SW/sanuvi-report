@@ -1514,6 +1514,31 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 
 ### 8.6.2. Resumen usando Gees Framework
 
-> Resumen del ciclo experimental aplicando el **Gees Framework**.
+Antes del lanzamiento de la versión To-Be, se resume el ciclo experimental completo de Ferova. Cada fase partió de los resultados de la fase anterior, desde la identificación de supuestos hasta la decisión sobre cada mejora.
 
-<!-- COMPLETAR -->
+**Fases del ciclo**
+
+| Fase | Sección | Qué se hizo | Resultado |
+|------|---------|-------------|-----------|
+| Planificación | 8.1 | Se identificaron supuestos, vacíos de conocimiento, ideas y afirmaciones sobre la plataforma, y se convirtieron en preguntas investigables con la técnica 5W+H. | 7 preguntas en un *Question Backlog* de estructura **Broad**. Las 3 de mayor puntaje (`Q-01`, `Q-02`, `Q-03`) se formalizaron en las *Experiment Cards* `EC-01` a `EC-03`. |
+| Diseño | 8.2 | Se definieron hipótesis de trabajo (H1) y nulas (H0), las métricas `M-01` a `M-08`, las condiciones de control y experimental, la escala, los métodos y el plan de tracking. | Un experimento por componente: FerovaFamily (20 cuidadores, 14 días), FerovaClinic (12 evaluadores, 5 tareas clínicas) y Landing Page (mínimo 100 sesiones, 10 días), ejecutados de forma secuencial. |
+| Experimentación | 8.3 | Se redactaron 5 historias To-Be (`US-TB01` a `US-TB05`), se planificó el *Sprint Backlog 2* y se realizaron entrevistas de validación con un cuidador y un profesional de salud. | Variantes experimentales de los tres componentes, entregadas mediante el pipeline del capítulo VII. |
+| Análisis | 8.4 | Se compararon las condiciones de control y experimental con un nivel de significancia α = 0.05 y se volvió a puntuar el *Question Backlog*. | Dos experimentos continúan (*persevere*) y uno cambia de rumbo (*pivot*). Entra la pregunta nueva `Q-09`. |
+| Aprendizaje | 8.5 | En la sesión de shareback se compartieron los hallazgos, se revisó la auditoría del proyecto y se acordaron acciones de mejora. | 7 acciones acordadas: 5 de prioridad alta y 2 de prioridad media. |
+
+**Resultados por experimento**
+
+| Experiment Card | Pregunta | Resultado principal | Decisión |
+|-----------------|----------|---------------------|----------|
+| **EC-01: FerovaFamily** | `Q-01`: ¿La tarjeta de progreso en el inicio aumenta la confirmación de dosis y la adherencia? | `M-01` subió de 60 % a 80 % (p = 0.0004, significativo). `M-02` subió de 40 % a 70 %, sin significancia (p = 0.370). | **PERSEVERE** |
+| **EC-02: FerovaClinic** | `Q-02`: ¿Los porcentajes explícitos, la etiqueta "Sin datos" y las alertas reducen el tiempo de identificación y los errores? | `M-03` bajó de 95 s a 70 s (p ≈ 0.000001, significativo). `M-04` bajó de 30 % a 10 %, sin significancia (p = 0.104). | **PERSEVERE** |
+| **EC-03: Landing Page** | `Q-03`: ¿Las cifras del INS/MINSA y los CTA por rol aumentan los clics y la redirección correcta? | `M-07` subió de 20 % a 36 % y `M-08` de 70 % a 94.4 %, ambas sin significancia (p = 0.118 y p = 0.116). | **PIVOT** |
+
+**Qué se lleva el equipo al lanzamiento**
+
+- **FerovaFamily:** la tarjeta de progreso se mantiene, porque aumenta la confirmación diaria de dosis. Falta evidencia sobre la adherencia semanal, así que `EC-01` se ampliará con una muestra mayor.
+- **FerovaClinic:** el mapa de calor con porcentajes, la etiqueta "Sin datos" y las alertas de hemoglobina se mantienen, porque reducen el tiempo de identificación de pacientes de riesgo. Falta confirmar el efecto sobre los errores de registro.
+- **Landing Page:** los CTA se rediseñarán y se volverán a evaluar mediante la pregunta `Q-09`, porque la mejora observada no alcanzó significancia estadística.
+- **Plataforma:** antes de escalar el uso se atenderán los hallazgos de alta prioridad de la auditoría: retirar secretos del repositorio, eliminar la clave JWT por defecto y habilitar HTTPS. También se implementará el tracking de `M-01` a `M-08`.
+
+Estas decisiones son preliminares, como se indica en 8.4.1, y deberán confirmarse con datos reales de uso en el siguiente ciclo de experimentación.
