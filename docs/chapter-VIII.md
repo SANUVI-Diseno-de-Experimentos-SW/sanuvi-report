@@ -914,16 +914,10 @@ Se mantienen las reglas de 8.2.6 y 8.2.8: los experimentos se ejecutan de forma 
 
 El presente *Sprint Backlog* corresponde al sprint de experimentación To-Be de Ferova. Su objetivo es implementar lo mínimo necesario para ejecutar las tres *Experiment Cards*: la tarjeta resumen de progreso en FerovaFamily, los porcentajes, la etiqueta "Sin datos" y las alertas preventivas en FerovaClinic, y la variante B de la Landing Page, junto con la medición definida en 8.2.8.
 
-**Board Screenshot:**
-
-<img src="../assets/img/chapter-VIII/to-be-sprint-backlog-2.png" alt="Board del Sprint Backlog 2" width="600px">
-
-**Board URL:** [completar enlace del tablero]
-
 | Campo | Valor |
 |-------|-------|
 | Sprint # | Sprint 2 |
-| Date | [YYYY-MM-DD] |
+| Date | 2026-11-19 |
 | Sprint 2 Goal | Implementar el *Simplest Useful Thing* de `EC-01`, `EC-02` y `EC-03` y su medición mínima, de modo que los tres experimentos puedan ejecutarse en el calendario de 8.2.6. |
 | Sprint 2 Velocity | 18 Story Points (todas las historias completadas) |
 | Sum of Story Points | 18 |
@@ -976,9 +970,9 @@ A diferencia de otras fases, en el ciclo de experimentación To-Be la Landing Pa
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
-| ferova-landing-page | `feature/ec-03-landing-variant-b` | [completar] | feat(landing): add INS/MINSA figures with cited sources (US-TB04) | [completar] |
-| ferova-landing-page | `feature/ec-03-landing-variant-b` | [completar] | feat(landing): add role-specific CTAs for FerovaFamily and FerovaClinic (US-TB05) | [completar] |
-| ferova-landing-page | `feature/ec-03-landing-variant-b` | [completar] | feat(landing): split unique sessions between variants A and B and log CTA clicks | [completar] |
+| ferova-landing-page | `feature/ec-03-landing-variant-b` | 92964bc | feat(landing): add INS/MINSA figures with cited sources (US-TB04) | 2026-09-28 |
+| ferova-landing-page | `feature/ec-03-landing-variant-b` | 92964bc | feat(landing): add role-specific CTAs for FerovaFamily and FerovaClinic (US-TB05) | 2026-09-28 |
+| ferova-landing-page | `feature/ec-03-landing-variant-b` | 92964bc | feat(landing): split unique sessions between variants A and B and log CTA clicks | 2026-09-28 |
 
 ##### Implemented Landing Page Feature by To-Be User Story
 
@@ -1000,13 +994,13 @@ A diferencia de otras fases, en el ciclo de experimentación To-Be la Landing Pa
 
 ##### Deployment Evidence
 
-La Landing Page permanece desplegada en GitHub Pages. **Link de despliegue:** [completar URL de GitHub Pages]
+La Landing Page permanece desplegada en GitHub Pages. **Link de despliegue:** https://sanuvi-diseno-de-experimentos-sw.github.io/ferova-landing-page/
 
-<img src="../assets/img/chapter-VIII/to-be-landing/variante-a-control.png" width="700px" alt="Landing Page Variante A (control)">
+<img src="../assets/img/chapter-VIII/LP/variante-a-control.png" width="700px" alt="Landing Page Variante A (control)">
 
 *Variante A (control): versión actual de la Landing Page.*
 
-<img src="../assets/img/chapter-VIII/to-be-landing/variante-b-experimental.png" width="700px" alt="Landing Page Variante B (experimental)">
+<img src="../assets/img/chapter-VIII/LP/variante-b-experimental.png" width="700px" alt="Landing Page Variante B (experimental)">
 
 *Variante B (experimental): cifras con fuente INS/MINSA y botones de acceso diferenciados por rol.*
 
@@ -1027,8 +1021,8 @@ En esta sección se presenta la evidencia de implementación de FerovaClinic cor
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
-| FerovaClinic (frontend web) | `feature/ec-02-heatmap-labels` | [completar] | feat(heatmap): show explicit adherence percentages and "Sin datos" label (US-TB02) | [completar] |
-| FerovaClinic (frontend web) | `feature/ec-02-hemoglobin-alerts` | [completar] | feat(hemoglobin): add non-blocking alerts for atypical age and hemoglobin values (US-TB03) | [completar] |
+| FerovaClinic (frontend web) | `feature/ec-02-heatmap-labels` | cea708e | feat(heatmap): show explicit adherence percentages and "Sin datos" label (US-TB02) | 2026-10-25 |
+| FerovaClinic (frontend web) | `feature/ec-02-hemoglobin-alerts` | cea708e | feat(hemoglobin): add non-blocking alerts for atypical age and hemoglobin values (US-TB03) | 2026-10-25 |
 
 ##### Implemented Frontend Feature by To-Be User Story
 
@@ -1064,7 +1058,7 @@ Estos cambios permiten contrastar las hipótesis de `EC-02`: que los porcentajes
 
 **Grupo experimental** — advertencia preventiva por valor atípico en el control de hemoglobina:
 
-<img src="../assets/img/chapter-VIII/to-be-frontend-web/hemoglobin-alert.png" width="700px" alt="Advertencia por valor atipico en el formulario de control de hemoglobina">
+<img src="../assets/img/chapter-VIII/to-be-frontend-web/hemoglobin-alert.jpeg" width="700px" alt="Advertencia por valor atipico en el formulario de control de hemoglobina">
 
 ##### Deployment Evidence
 
@@ -1087,8 +1081,8 @@ En esta sección se presenta la evidencia de implementación de FerovaFamily (Ko
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
-| ferova-mobile-android | `feature/ec-01-progress-card` | [completar] | feat(home): add progress summary card with streak, 75 % goal and last hemoglobin (US-TB01) | [completar] |
-| ferova-mobile-android | `feature/ec-01-progress-card` | [completar] | feat(analytics): track adherence, streak and hemoglobin views with Firebase Analytics | [completar] |
+| ferova-mobile-android | `feature/ec-01-progress-card` | 1e9deb7 | feat(home): add progress summary card with streak, 75 % goal and last hemoglobin (US-TB01) | 2026-09-30 |
+| ferova-mobile-android | `feature/ec-01-progress-card` | 1e9deb7 | feat(analytics): track adherence, streak and hemoglobin views with Firebase Analytics | 2026-09-30 |
 
 ##### Implemented Mobile Feature by To-Be User Story
 
@@ -1110,15 +1104,15 @@ La integración de Firebase Analytics en el proyecto `ferova-family-68bb1` y la 
 
 **Grupo experimental** — pantalla de inicio con la tarjeta resumen:
 
-<img src="../assets/img/chapter-VIII/to-be-mobile/home-progress-card.png" width="250px" alt="Pantalla de inicio de FerovaFamily con tarjeta resumen de progreso">
+<img src="../assets/img/chapter-VIII/to-be-mobile/home-progress-card.jpeg" width="250px" alt="Pantalla de inicio de FerovaFamily con tarjeta resumen de progreso">
 
 **Grupo de control** — pantalla de inicio actual, sin tarjeta resumen:
 
-<img src="../assets/img/chapter-VIII/to-be-mobile/home-control.png" width="250px" alt="Pantalla de inicio de FerovaFamily sin tarjeta resumen">
+<img src="../assets/img/chapter-VIII/to-be-mobile/home-control.jpeg" width="250px" alt="Pantalla de inicio de FerovaFamily sin tarjeta resumen">
 
 **Paciente sin control de hemoglobina** — tarjeta con estado vacío:
 
-<img src="../assets/img/chapter-VIII/to-be-mobile/home-empty-hemoglobin.png" width="250px" alt="Tarjeta resumen sin registro de hemoglobina">
+<img src="../assets/img/chapter-VIII/to-be-mobile/home-empty-hemoglobin.jpeg" width="250px" alt="Tarjeta resumen sin registro de hemoglobina">
 
 ##### Deployment Evidence
 
@@ -1163,9 +1157,9 @@ Los datos de `M-01` y `M-02` se calculan a partir de los registros de dosis prog
 
 El backend (ASP.NET Core, .NET 9) permanece desplegado en Railway mediante Dockerfile, y el *workflow* `backend-ci.yml` verifica su compilación en cada `push` y `pull_request` (secciones 7.1 y 7.3). La disponibilidad del servicio y de sus endpoints se comprueba mediante Swagger UI.
 
-**Link de despliegue del backend:** https://webapplication1-production-3774.up.railway.app
+**Link de despliegue del backend:** https://webapplication1-production-3774.up.railway.app/api-docs
 
-<img src="../assets/img/chapter-VIII/to-be-backend/swagger-endpoints-reused.png" width="800px" alt="Swagger UI con los endpoints reutilizados por los experimentos">
+<img src="../assets/img/chapter-VIII/to-be-backend/swagger-endpoints-reused.jpeg" width="800px" alt="Swagger UI con los endpoints reutilizados por los experimentos">
 
 ##### Summary of To-Be RESTful API Support
 
@@ -1193,7 +1187,9 @@ La participación en el Sprint se distribuyó, según el *Sprint Backlog 2*, de 
 
 ##### Analíticas de Colaboración (GitHub Insights)
 
-<img src="../assets/img/chapter-VIII/collaboration-insights.png" alt="Team Collaboration Insights">
+<img src="../assets/img/chapter-VIII/collaboration-insights-backend.jpeg" alt="Team Collaboration Insights">
+<img src="../assets/img/chapter-VIII/collaboration-insights-frontend.jpeg" alt="Team Collaboration Insights">
+<img src="../assets/img/chapter-VIII/collaboration-insights-landingPage.jpeg" alt="Team Collaboration Insights">
 
 *Captura de Insights → Contributors de los repositorios del Sprint 2 (`ferova-landing-page`, FerovaClinic, `ferova-mobile-android` y `WebApplication1`) y del repositorio del informe (`sanuvi-report`).*
 
@@ -1201,10 +1197,10 @@ La participación en el Sprint se distribuyó, según el *Sprint Backlog 2*, de 
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
-| **ferova-landing-page** | `feature/ec-03-landing-variant-b` | [completar] | feat(landing): add role-specific CTAs for FerovaFamily and FerovaClinic (US-TB05) | [completar] |
-| **FerovaClinic (frontend web)** | `feature/ec-02-heatmap-labels` | [completar] | feat(heatmap): show explicit adherence percentages and "Sin datos" label (US-TB02) | [completar] |
-| **FerovaClinic (frontend web)** | `feature/ec-02-hemoglobin-alerts` | [completar] | feat(hemoglobin): add non-blocking alerts for atypical age and hemoglobin values (US-TB03) | [completar] |
-| **ferova-mobile-android** | `feature/ec-01-progress-card` | [completar] | feat(home): add progress summary card with streak, 75 % goal and last hemoglobin (US-TB01) | [completar] |
+| **ferova-landing-page** | `feature/ec-03-landing-variant-b` | f865bb1 | feat(landing): add role-specific CTAs for FerovaFamily and FerovaClinic (US-TB05) | 2026-11-09 |
+| **FerovaClinic (frontend web)** | `feature/ec-02-heatmap-labels` | 39be8c1 | feat(heatmap): show explicit adherence percentages and "Sin datos" label (US-TB02) | 2026-10-24 |
+| **FerovaClinic (frontend web)** | `feature/ec-02-hemoglobin-alerts` | 39be8c1 | feat(hemoglobin): add non-blocking alerts for atypical age and hemoglobin values (US-TB03) | 2026-10-24 |
+| **ferova-mobile-android** | `feature/ec-01-progress-card` | 1e9deb7 | feat(home): add progress summary card with streak, 75 % goal and last hemoglobin (US-TB01) | 2026-09-30 |
 | **WebApplication1** | `main` | - | *Sin modificaciones funcionales para este Sprint (reutilización de la API)* | - |
 
 ##### Interpretación de la Colaboración y Dinámica de Equipo
@@ -1213,7 +1209,94 @@ El Sprint 2 involucró a los cinco integrantes de SANUVI, con tareas repartidas 
 
 La combinación de ramas por *feature*, *pull requests* hacia `develop` e integración continua permitió que cada variante experimental llegara a los participantes por el pipeline del capítulo VII, y que la evidencia de colaboración de cada integrante pueda contrastarse con los analíticos de GitHub.
 
+### 8.3.4. To-Be Validation Interviews
 
+#### 8.3.4.1. Diseño de Entrevistas
+
+A diferencia del diseño exploratorio inicial de la sección `6.3.1` (enfocado en validar la línea base *As-Is*), estas sesiones se diseñaron para evaluar los incrementos **To-Be** priorizados en `8.3.1` y `8.3.2`, su articulación entre *FerovaFamily* y *FerovaClinic*, y la identificación de ajustes necesarios para el ciclo de retroalimentación (`8.4`).
+
+##### Segmento 1: Madres y cuidadores de niños con anemia (`EC-01` / `US-TB01` y `EC-03` / `US-TB04`–`US-TB05`)
+
+**Elementos To-Be a validar**
+
+* Claridad visual y efecto motivacional de la tarjeta resumen de progreso en el inicio de *FerovaFamily* (racha diaria activa, avance porcentual hacia la meta ≥ 75 % según la NTS N.° 213-MINSA/DGIESP-2024 y última hemoglobina — `US-TB01`).
+* Continuidad y facilidad de la confirmación diaria de dosis (`M-01`, `M-02`) como eje de trazabilidad del tratamiento.
+* Experiencia en los flujos de soporte que sostienen la retención familiar: diario nutricional, reserva de citas (vinculada a `Q-05`), mapa de postas cercanas y chat directo con el enfermero.
+* Claridad de las cifras oficiales INS/MINSA y botones *CTA* diferenciados por rol en la Landing Page (`US-TB04`, `US-TB05`).
+
+**Guía de preguntas To-Be**
+
+1. **Tarjeta resumen de progreso y motivación de adherencia (`US-TB01`):**
+   * ¿Qué te transmite la tarjeta inicial con tu racha diaria, el avance porcentual hacia la meta del 75 % y el último control de hemoglobina?
+   * ¿Visualizar ese progreso desde el inicio te motiva a sostener el seguimiento diario sin generar sobrecarga visual?
+2. **Flujo de confirmación diaria de dosis (`M-01` / `M-02`):**
+   * ¿Te queda claro cómo confirmar la dosis del día y consultar la trazabilidad del tratamiento?
+   * ¿Qué ventaja percibes frente a llevar el control del suplemento en papel o en hojas de cálculo?
+3. **Flujos complementarios y detección de fricciones (`Q-05` y soporte):**
+   * ¿Qué te pareció el registro diario de alimentos en el diario nutricional, la precisión del mapa de postas cercanas y la comunicación directa mediante el chat con enfermería?
+   * Al reservar una cita médica, ¿qué tan fácil o dudoso te resultó elegir especialista y horario disponible?
+4. **Acceso por rol en Landing Page (`EC-03`) y valoración final:**
+   * Desde la Landing Page, ¿identificas con claridad el respaldo institucional (INS/MINSA) y qué botón de acceso corresponde a *FerovaFamily*?
+   * ¿Cuál fue la funcionalidad más valiosa del flujo y qué mejorarías o recomendarías a otras familias?
+
+##### Segmento 2: Personal de salud — Enfermeros/as, Nutricionistas y Pediatría (`EC-02` / `US-TB02`–`US-TB03` y articulación con `EC-01`)
+
+**Elementos To-Be a validar**
+
+* Rapidez y precisión clínica al interpretar porcentajes explícitos de adherencia y la etiqueta `"Sin datos"` en `/heatmap` y `/risk-overview` (`US-TB02`, `M-03`).
+* Utilidad clínica de las alertas preventivas no bloqueantes ante valores atípicos de edad o hemoglobina en `/hemoglobin-control` (`US-TB03`, `M-04`).
+* Impacto operativo de articular la racha diaria de *FerovaFamily* (`US-TB01`) con la visibilidad temprana en *FerovaClinic* para prevenir abandonos tras el control de hemoglobina.
+* Requisitos institucionales y viabilidad práctica para ejecutar un piloto en un establecimiento de salud.
+
+**Guía de preguntas To-Be**
+
+1. **Lectura de riesgo con porcentajes y etiqueta `"Sin datos"` (`US-TB02` / `M-03`):**
+   * ¿La incorporación de porcentajes explícitos, mapa de calor y la etiqueta `"Sin datos"` en *FerovaClinic* te permite identificar con mayor rapidez a los pacientes en alto riesgo frente a una tabla convencional?
+   * ¿Queda clara la diferencia entre un paciente con baja adherencia y un caso sin registros cargados?
+2. **Alertas preventivas no bloqueantes (`US-TB03` / `M-04`):**
+   * ¿Las advertencias ante valores atípicos de edad o hemoglobina ayudan a reducir errores de registro sin interrumpir el flujo de atención?
+3. **Articulación clínica con la adherencia de *FerovaFamily* (`US-TB01`):**
+   * ¿En qué medida la racha diaria de *FerovaFamily* motiva a las madres y te permite intervenir de manera oportuna desde *FerovaClinic* frente a los recordatorios manuales actuales?
+4. **Adopción institucional y viabilidad de piloto:**
+   * ¿Qué funcionalidades adicionales priorizarías (p. ej., alertas de controles atrasados o exportación de listados) y qué requisitos normativos o técnicos (historia clínica electrónica, estandarización, consentimiento informado) son indispensables para adoptar Ferova?
+   * Del 1 al 5, ¿qué tan viable consideras ejecutar un piloto en un servicio pequeño?
+
+#### 8.3.4.2. Registro de Entrevistas
+
+**Segmento 1: Madres y cuidadores de niños con anemia**
+
+| Campo | Dato |
+|-------|------|
+| Nombres y apellidos | Alessandro Daniel Bravo Castillo |
+| Edad | 28 |
+| Distrito | Pueblo Libre |
+| Evidencia | <div align="center"><img src="../assets/img/chapter-VI/entrevista-validacion/alessandroBravo.png" width="500"></div> |
+| Fecha | 13/11/2026 |
+| Timing | 00:00 min - 07:18 min |
+| Enlace del video | [https://shorturl.at/NLMdJ](https://shorturl.at/NLMdJ) |
+| Resumen (orientado al To-Be) | Desde el enfoque **To-Be**, la sesión con **Alessandro Daniel Bravo Castillo** respaldó la dirección experimental de *FerovaFamily* (`EC-01` / `US-TB01`): el entrevistado señaló la **confirmación de dosis** como la funcionalidad más valiosa gracias a la trazabilidad que aporta al tratamiento, validando la pertinencia de destacar la racha activa, el avance hacia la meta de ≥ 75 % y la última hemoglobina desde el inicio para reforzar las métricas `M-01` y `M-02`. Destacó una experiencia general cómoda, intuitiva y ágil (completada sin ayuda, con colores y tipografía claros), junto con el valor conjunto del registro de pacientes, el diario nutricional, el mapa preciso de postas cercanas para primeras visitas y el chat directo con enfermería sin intermediarios. Como hallazgo accionable para futuros ciclos *To-Be*, mencionó una ligera indecisión personal al elegir médico y horario durante la reserva de citas (pese a completar el flujo), evidencia cualitativa que respalda mantener `Q-05` priorizada en el *Question Backlog* (`8.1.4` y `8.4.2`). No detectó fallos ni funciones ausentes y confirmó que recomendaría la plataforma a padres que aún controlan tratamientos en papel o Excel. |
+
+**Segmento 2: Personal de salud (Enfermeros/as, Nutricionistas y Pediatría)**
+
+| Campo | Dato |
+|-------|------|
+| Nombres y apellidos | Hugo Rojas Olivera |
+| Edad | 72 |
+| Distrito | La Molina |
+| Evidencia | <div align="center"><img src="../assets/img/chapter-VI/entrevista-validacion/hugoRojas.jpg" width="500"></div> |
+| Fecha | 25/11/2026 |
+| Timing | 00:00 min - 05:54 min |
+| Enlace del video | [https://shorturl.at/JvP9s](https://shorturl.at/JvP9s) |
+| Resumen (orientado al To-Be) | Desde el enfoque **To-Be**, el Dr. **Hugo Rojas Olivera** (pediatra y director ejecutivo de un hospital de emergencias) validó directamente los incrementos del Sprint 2 en *FerovaClinic* (`EC-02`) y su articulación con *FerovaFamily* (`EC-01`). Partiendo del problema clínico actual —pérdida de seguimiento tras el control de hemoglobina y recordatorios manuales por WhatsApp—, confirmó que los **porcentajes explícitos, el mapa de calor y la etiqueta `"Sin datos"`** (`US-TB02`) junto con las **alertas por valores atípicos** (`US-TB03`) agilizan la identificación temprana de pacientes en riesgo (`M-03`, `M-04`). Asimismo, valoró positivamente que la **racha diaria** de *FerovaFamily* (`US-TB01`) motive a las madres y que reflejar su adherencia en *FerovaClinic* permita actuar antes desde el establecimiento de salud. Como insumos de evolución *To-Be* posterior al experimento, sugirió incorporar **alertas de controles atrasados** y **exportación de la lista de pacientes**, señaló que la adopción institucional exige integración con la historia clínica electrónica (HCE), estandarización y consentimiento informado, y calificó con **4 de 5** la probabilidad de un piloto en un servicio pequeño. |
+
+##### Síntesis de hallazgos de validación To-Be
+
+| Entrevistado / Segmento | Incremento To-Be validado | Evidencia cualitativa clave | Vínculo con 8.4 (Decisiones / Backlog) |
+|---|---|---|---|
+| **Alessandro Daniel Bravo Castillo** (Segmento 1: Madres y cuidadores) | `EC-01` (`US-TB01`) y ecosistema *FerovaFamily*; backlog `Q-05` | Señaló la confirmación de dosis como la función más valiosa por su trazabilidad, con UX intuitiva sin ayuda; valoró el diario nutricional, mapa de postas y chat directo; reportó ligera indecisión al elegir médico y horario al reservar citas. | Respalda la decisión **`PERSEVERE`** en `EC-01` (`M-01`: +20 pp, `p = 0.0004`) y fundamenta mantener `Q-05` priorizada en `8.4.2`. |
+| **Hugo Rojas Olivera** (Segmento 2: Personal de salud) | `EC-02` (`US-TB02`, `US-TB03`) y articulación con `EC-01` (`US-TB01`) | Validó porcentajes explícitos, mapa de calor, etiqueta `"Sin datos"` y alertas ante valores atípicos para agilizar la identificación de riesgo; destacó la racha diaria móvil para intervenir antes y otorgó **4 de 5** a la viabilidad de un piloto pequeño. | Respalda la decisión **`PERSEVERE`** en `EC-02` (`M-03`, `p = 0.000001`), orienta `Q-07` y recoge requisitos *To-Be* futuros (alertas de controles atrasados, exportación de pacientes, HCE, estandarización y consentimiento informado). |
+
+Respecto a la **Landing Page** (`EC-03` / `US-TB04`–`US-TB05`), estas dos sesiones cualitativas se centraron en los flujos operativos móviles y clínicos sin incluir un recorrido específico sobre las variantes A/B de aterrizaje. Dado que la evaluación cuantitativa posterior en `8.4.1` arrojó mejoras positivas pero no estadísticamente significativas (`M-07`: `p = 0.118`; `M-08`: `p = 0.116`; decisión **`PIVOT`**), se refuerza la incorporación de la nueva pregunta **`Q-09`** en `8.4.2` para abordar entrevistas cualitativas dedicadas al contenido y diferenciación de los *CTA* en el siguiente ciclo de experimentación.
 
 ## 8.4. Experiment Aftermath & Analysis
 
@@ -1420,13 +1503,9 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 
 | Campo | Dato |
 |-------|------|
-| Enlace del video | [URL de Microsoft Stream] |
-| Duración | [mm:ss] |
+| Enlace del video (Microsoft Stream) | [Video About-the-Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201822697_upc_edu_pe/IQBQbuwzJ7uRR4dBZFUT9qBSAbu6bmY5ZjkGig1zBfYDx0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ZF9dZn) |
+| Enlace del video (YouTube) | [URL de YouTube] |
+| Duración | 01:00 |
 
 <img src="../assets/img/chapter-VIII/about-the-product-intro.png" alt="Captura del video intro">
 
-### 8.6.2. Resumen usando Gees Framework
-
-> Resumen del ciclo experimental aplicando el **Gees Framework**.
-
-<!-- COMPLETAR -->

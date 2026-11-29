@@ -80,28 +80,26 @@ La definición de componentes de alertas y notificaciones permitió organizar lo
 
 Esta organización facilita la identificación y seguimiento de incidencias técnicas y permite diferenciar los eventos dirigidos al equipo de desarrollo de aquellos relacionados con la validación de versiones por parte de los testers. La consolidación de mecanismos de comunicación y seguimiento constituye una oportunidad para fortalecer la respuesta ante incidentes.
 
-</div>
+**Sobre la planificación y el desarrollo de experimentos**
 
-## Video App Validation
+La aplicación del enfoque Experiment-Driven Development permitió estructurar un proceso de validación para Ferova, transformando las suposiciones identificadas durante las etapas de investigación y diseño en preguntas, hipótesis y experimentos medibles. Mediante las Experiment Cards EC-01, EC-02 y EC-03 se establecieron condiciones de control y experimentales para evaluar mejoras en FerovaFamily, FerovaClinic y la Landing Page. Este proceso permitió orientar las propuestas de mejora hacia objetivos concretos y métricas relacionadas con las necesidades de los segmentos identificados, evitando tomar decisiones únicamente a partir de suposiciones del equipo.
 
-| Campo | Dato |
-|-------|------|
-| Enlace del video | [URL de Microsoft Stream] |
-| Duración | [mm:ss] |
+**Sobre la definición y selección de métricas de negocio**
 
-<img src="../assets/img/conclusions/video-app-validation.png" alt="Captura del video App Validation">
+La definición de las métricas M-01 a M-08 permitió establecer criterios cuantificables para evaluar los resultados esperados de los experimentos. Estas métricas abarcan aspectos como la confirmación diaria de dosis, la adherencia semanal, el tiempo de identificación de pacientes de alto riesgo, los errores de registro clínico, la interacción con los botones de acceso y las redirecciones según el segmento de usuario. Su establecimiento permitió relacionar las hipótesis con indicadores específicos y definir qué información debe recopilarse para evaluar el desempeño de las mejoras propuestas.
 
-<!-- COMPLETAR -->
+**Sobre la evaluación de los resultados experimentales**
 
-## Video About-the-Team
+El análisis de los resultados de EC-01, EC-02 y EC-03 permitió identificar diferencias entre las condiciones de control y experimentales, así como establecer decisiones de continuidad para cada propuesta. En EC-01 se observó una mejora en la confirmación diaria de dosis de FerovaFamily, mientras que en EC-02 se identificó una reducción del tiempo de identificación de pacientes de alto riesgo en FerovaClinic. Por otro lado, EC-03 presentó incrementos en las métricas de interacción y redirección de la Landing Page, aunque sin alcanzar significancia estadística. Estos resultados permitieron establecer decisiones de tipo PERSEVERE para los dos primeros experimentos y PIVOT para el tercero. No obstante, debido a las limitaciones de las muestras y a la necesidad de contar con mediciones reales adicionales, los resultados deben interpretarse con cautela y no como una validación definitiva de las hipótesis.
 
-| Campo | Dato |
-|-------|------|
-| Enlace del video | [URL de Microsoft Stream] |
-| Duración | [mm:ss] |
+**Sobre la evaluación técnica y la analítica de datos**
 
-<img src="../assets/img/conclusions/video-about-the-team.png" alt="Captura del video About-the-Team">
+La incorporación de Google Lighthouse y Firebase Analytics permitió complementar la evaluación de Ferova mediante dos enfoques. Por un lado, Google Lighthouse facilitó la identificación de oportunidades de mejora en rendimiento, accesibilidad, buenas prácticas y SEO en la Landing Page y FerovaClinic. Por otro lado, Firebase Analytics permitió instrumentar eventos personalizados en FerovaFamily relacionados con la confirmación de dosis, la consulta del progreso de adherencia, la evolución de hemoglobina y las rachas de cumplimiento. La verificación mediante DebugView permitió observar la recepción de los eventos de visualización implementados, estableciendo una base para el seguimiento de las interacciones dentro de la aplicación móvil. En conjunto, estas herramientas fortalecen la capacidad del equipo para identificar aspectos técnicos y recopilar información sobre el uso de las funcionalidades de la plataforma.
 
-> El video incluye los testimonios de cada integrante sobre cómo el trabajo desarrollado contribuyó al **ABET - EAC - Student Outcome 4**.
+**Sobre el aprendizaje continuo y la toma de decisiones**
 
-<!-- COMPLETAR -->
+El proceso de Continuous Learning permitió consolidar los aprendizajes obtenidos mediante el análisis de resultados, la revisión del backlog de preguntas y la sesión de Shareback del equipo. La aplicación de las decisiones PERSEVERE y PIVOT permitió reconocer qué propuestas deben continuar desarrollándose y cuáles necesitan modificaciones antes de una nueva evaluación. Asimismo, la incorporación de nuevas preguntas de investigación permitió mantener un ciclo de mejora continua, en el que los resultados de cada experimento sirven como punto de partida para formular nuevas hipótesis y orientar las siguientes actividades del equipo SANUVI.
+
+**Sobre las oportunidades de mejora y la continuidad de Ferova**
+
+El desarrollo del Capítulo VIII permitió reconocer que la evolución de Ferova no depende únicamente de incorporar nuevas funcionalidades, sino también de comprobar su utilidad mediante evidencia y mediciones. Entre las principales oportunidades de mejora se encuentran ampliar la validación de la adherencia semanal en FerovaFamily, continuar evaluando las alertas y los mecanismos de identificación de riesgo en FerovaClinic, optimizar los llamados a la acción de la Landing Page e incrementar la instrumentación de eventos en los componentes web. Por ello, se concluye que Ferova cuenta con una base funcional y técnica sobre la cual se pueden desarrollar nuevos ciclos de experimentación, orientados a mejorar progresivamente el seguimiento del tratamiento de la anemia y la coordinación entre los apoderados y el personal de salud.
