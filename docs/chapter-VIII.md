@@ -1402,6 +1402,16 @@ Según la auditoría sincera realizada al proyecto, que revisó el código y la 
 | 8 | Experimentación | No se encontró en el código una herramienta de analítica (por ejemplo, PostHog o Firebase Analytics) que respalde el plan de tracking de 8.2.8. Las diferencias estadísticas de 8.4 deben validarse con datos reales. | Media | Implementar el tracking de M-01 a M-08 antes del siguiente ciclo y registrar el tamaño de muestra de cada experimento. |
 | 9 | Mantenimiento | El frontend conserva llamadas a `console.log` en producción. | Baja | Eliminarlas o sustituirlas por un servicio de logging. |
 
+**Acciones acordadas**
+
+| Acción | Origen | Prioridad |
+|--------|--------|-----------|
+| Mantener y ampliar EC-01 con mayor muestra para validar M-02. | 8.4.1 | Alta |
+| Mantener y ampliar EC-02 para validar M-04. | 8.4.1 | Alta |
+| Rediseñar los CTA de la Landing Page y volver a evaluar (Q-09). | 8.4.2 | Alta |
+| Retirar secretos del repositorio, rotar credenciales y corregir `.gitignore`. | Auditoría #1 y #2 | Alta |
+| Eliminar la clave JWT por defecto y habilitar HTTPS. | Auditoría #3 y #5 | Alta |
+
 ## 8.6. To-Be Software Platform Pre-launch
 
 ### 8.6.1. About-the-Product Intro Video
